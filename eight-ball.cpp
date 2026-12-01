@@ -2,26 +2,38 @@
 #include <unistd.h>
 using namespace std;
 
-string ques = "hello";
+string question = "hello";
 
 int main() {
-  cout << "magic eight ball program\n\n";
+  cout << "this is a magic eight ball program\n\n";
   
-  cout << "        %%%%%\n";
-  cout << "      %%%%%%%%%\n";
-  cout << "    %%%%%   %%%%%\n";
-  cout << "   %%%%       %%%%\n";
-  cout << "   %%%    8    %%%\n";
-  cout << "   %%%%       %%%%\n";
-  cout << "    %%%%%   %%%%%\n";
-  cout << "      %%%%%%%%%\n";
-  cout << "        %%%%%\n";
-  sleep(2);
+  cout << "         , - ~ ~ ~ - ,           \n";
+  cout << "     , '               ' ,       \n";
+  cout << "   ,                       ,     \n";
+  cout << "  ,           ,-.           ,    \n";
+  cout << " ,           /   \\           ,  \n";
+  cout << " ,          |  8  |          ,   \n";
+  cout << " ,           \\   /           ,  \n";
+  cout << "  ,           `-'            ,   \n";
+  cout << "   ,                       ,     \n";
+  cout << "     ,                  , '      \n";
+  cout << "       ' - , _ _ _ ,  '          \n";
 
-  system("clear"); //basically just runs a bash cmd
-  // stackoverflow.com  -- link to long, broken to 2 lines
-  // /questions/4062045/clearing-terminal-in-linux-with-c-code
-  
-  cout << "hello world\n";
+  sleep(5);
+
+  system("clear"); //basically just runs a bash comand
+  //stackoverflow.com/questions/4062045/clearing-terminal-in-linux-with-c-code
+
+  while(true) {
+    cout << "please input your question\n\n";
+    
+    cout << " +---------------------------------------\n";
+    cout << " | ";
+    cin >> question;
+    question = "hello";
+    cout << " +---------------------------------------\n\n";
+
+    cout << question;
+  }
 }
 
