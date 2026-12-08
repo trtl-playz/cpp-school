@@ -19,7 +19,7 @@ int main() {
   cout << " ,           /   \\           ,  \n";
   cout << " ,          |  8  |          ,   \n";
   cout << " ,           \\   /           ,  \n";
-  cout << "  ,           `-'            ,   \n";
+  cout << "  ,           `-'           ,   \n";
   cout << "   ,                       ,     \n";
   cout << "     ,                  , '      \n";
   cout << "       ' - , _ _ _ ,  '          \n";
