@@ -5,7 +5,7 @@ using namespace std;
 
 int cScore = 0; //computer score
 int pScore = 0; //person score
-int pInNum = 0; //player char to num, 1=r 2=s 3=p 0=null
+int pInNum = 3; //player char to num, 0=r 1=s 2=p 3=null
 int winCon = 0; //round wins needed to win game
 
 char pInput = 'h'; //selection
@@ -15,21 +15,23 @@ char pInput = 'h'; //selection
 void charToNum(char in) {
   if(in == 'r') {
     cout << "player choose rock\n";
-    pInNum = 1;
+    pInNum = 0;
   }
   else if(in == 's') {
     cout << "player choose scissors\n";
-    pInNum = 2;
+    pInNum = 1;
   }
   else if(in == 'p') {
     cout << "player choose paper\n";
-    pInNum = 3;
+    pInNum = 2;
   }
 }
 
 void mathPvC() {
   cScore = rand() % 3;
-  cout << cScore << "\n";
+  if(cScore == pScore) {
+    cout << "players tied\n";
+  }
 }
 
 int main() {
@@ -51,6 +53,7 @@ int main() {
     if(pInput == 'r' || pInput == 's' || pInput == 'p'){
       charToNum(pInput);
     }
+    
     mathPvC();
   }
   
